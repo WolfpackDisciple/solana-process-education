@@ -1,0 +1,28 @@
+# Rust/Anchor
+/target
+**/*.rs.bk
+Cargo.lock
+
+# Node
+node_modules/
+**/node_modules/
+package-lock.json
+yarn.lock
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
